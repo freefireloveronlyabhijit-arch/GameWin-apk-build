@@ -1,0 +1,6 @@
+{
+  "name": "GameWin",
+  "description": "Join and manage Free Fire esports tournaments, view matches, and win rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
